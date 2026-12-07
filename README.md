@@ -10,10 +10,25 @@ For this extra labor assignment, our team added Bluetooth communication to the t
 
 We used an HC-05 Bluetooth module connected to an Arduino Mega 2560. The robot can receive driving commands from a laptop or an Android phone, send motor speed information back to the user, and receive new code wirelessly from a laptop. We also reused the encoder-based motor controller and feedforward model developed during Milestone 1.
 
-<!-- FIGURE 1: Add a photo of the complete robot. Save as imgs/fig1_robot.jpg and uncomment the next line.
-![Finished Bluetooth-controlled robot](imgs/fig1_robot.jpg)
--->
+<h3>Robot Assembly</h3>
 
+<p align="center">
+  <img src="imgs/robot_top_view.jpg" width="600">
+  <br>
+  <em>Figure 1. Top view of the assembled robot.</em>
+</p>
+
+<p align="center">
+  <img src="imgs/robot_side_view.jpg" width="500">
+  <br>
+  <em>Figure 2. Side view showing the robot chassis and lifting mechanism.</em>
+</p>
+
+<p align="center">
+  <img src="imgs/robot_front_view.jpg" width="400">
+  <br>
+  <em>Figure 3. Front view of the completed robot.</em>
+</p>
 
 For step-by-step installation, pairing, driving and wireless upload instructions, see [INSTRUCTIONS.md](INSTRUCTIONS.md).
 
@@ -65,14 +80,15 @@ flowchart TD
 | STATE | RESET through the transistor reset circuit |
 | EN | Not connected during normal operation |
 
-<!-- FIGURE 3: Add a verified wiring schematic as imgs/fig3_wiring.png.
-![HC-05 wiring and automatic reset circuit](imgs/fig3_wiring.png)
--->
+<h3>HC-05 Bluetooth Module</h3>
 
-<!-- FIGURE 4: Add a close-up photo of the actual HC-05 and reset circuit as imgs/fig4_hardware.jpg.
-![Bluetooth module and reset circuit](imgs/fig4_hardware.jpg)
--->
+<p align="center">
+  <img src="imgs/hc05_bluetooth_module.jpg" width="350">
+</p>
 
+<p align="center">
+  <em>Figure 4. HC-05 Bluetooth module and its electrical connections.</em>
+</p>
 ### Why a voltage divider is needed
 
 The Mega transmits 5 V logic, while the HC-05 RX input uses approximately 3.3 V logic. We used a 1 kΩ resistor from Mega TX0 to HC-05 RXD and a 2 kΩ resistor from RXD to ground. The divider output is:
@@ -92,6 +108,21 @@ Our circuit uses the HC-05 STATE signal to trigger a short reset pulse when a Bl
 The team's initial capacitor-only approach did not pull RESET low enough reliably, so the transistor circuit was used instead. This also means connecting by Bluetooth can restart the running sketch.
 
 Pins 0 and 1 are shared with the USB serial interface. When uploading through USB, disconnect the HC-05 TXD wire from pin 0 to avoid interference, and reconnect it afterward for Bluetooth operation.
+
+<h3>Breadboard Wiring</h3>
+
+<p align="center">
+  <img src="imgs/breadboard_circuit_detail_01.jpg" width="400">
+  <img src="imgs/breadboard_circuit_detail_02.jpg" width="400">
+  <br>
+  <em>Figures 5–6. Close-up photographs of the breadboard wiring.</em>
+</p>
+
+<p align="center">
+  <img src="imgs/breadboard_circuit_detail_03.jpg" width="400">
+  <br>
+  <em>Figure 7. Additional view of the circuit connections.</em>
+</p>
 
 ## 4. Software organization
 
