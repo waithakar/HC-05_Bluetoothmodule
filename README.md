@@ -13,19 +13,19 @@ We used an HC-05 Bluetooth module connected to an Arduino Mega 2560. The robot c
 <h3>Robot Assembly</h3>
 
 <p align="center">
-  <img src="imgs/robot_top_view.jpg" width="600">
+  <img src="imgs/robot_readme_images/imgs/robot_top_view.jpg" width="600">
   <br>
   <em>Figure 1. Top view of the assembled robot.</em>
 </p>
 
 <p align="center">
-  <img src="imgs/robot_side_view.jpg" width="500">
+  <img src="imgs/robot_readme_images/imgs/robot_side_view.jpg" width="500">
   <br>
   <em>Figure 2. Side view showing the robot chassis and lifting mechanism.</em>
 </p>
 
 <p align="center">
-  <img src="imgs/robot_front_view.jpg" width="400">
+  <img src="imgs/robot_readme_images/imgs/robot_front_view.jpg" width="400">
   <br>
   <em>Figure 3. Front view of the completed robot.</em>
 </p>
@@ -83,7 +83,7 @@ flowchart TD
 <h3>HC-05 Bluetooth Module</h3>
 
 <p align="center">
-  <img src="imgs/hc05_bluetooth_module.jpg" width="350">
+  <img src="imgs/robot_readme_images/imgs/hc05_bluetooth_module.jpg" width="350">
 </p>
 
 <p align="center">
@@ -112,14 +112,14 @@ Pins 0 and 1 are shared with the USB serial interface. When uploading through US
 <h3>Breadboard Wiring</h3>
 
 <p align="center">
-  <img src="imgs/breadboard_circuit_detail_01.jpg" width="400">
-  <img src="imgs/breadboard_circuit_detail_02.jpg" width="400">
+  <img src="imgs/robot_readme_images/imgs/breadboard_circuit_detail_01.jpg" width="400">
+  <img src="imgs/robot_readme_images/imgs/breadboard_circuit_detail_02.jpg" width="400">
   <br>
   <em>Figures 5–6. Close-up photographs of the breadboard wiring.</em>
 </p>
 
 <p align="center">
-  <img src="imgs/breadboard_circuit_detail_03.jpg" width="400">
+  <img src="imgs/robot_readme_images/imgs/breadboard_circuit_detail_03.jpg" width="400">
   <br>
   <em>Figure 7. Additional view of the circuit connections.</em>
 </p>
