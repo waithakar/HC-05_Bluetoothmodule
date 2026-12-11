@@ -26,7 +26,6 @@ If you want to know what the project is or how it's wired, please refer to [READ
 
 6. Click the check mark (**Verify**). You should see a line starting with `Sketch uses` and one that says `Maximum is 253952 bytes`. If the maximum says 28672 instead, the wrong board is selected.
 
-imgs/fig6_board_menu.png
 
 ## Part 2: Your first upload (USB cable)
 
@@ -55,7 +54,6 @@ You only need to do this once per laptop.
 
 **Can't find it?** Press **Windows key + R**, type `devicepairingwizard`, and hit Enter. This older pairing window shows every nearby device and often finds the HC-05 when Settings can't.
 
-![Fig. 7: The Windows Add a device window with H-C-2010-06-01 in the list](imgs/fig7_pairing.png)
 
 ## Part 4: Find the right COM port
 
@@ -75,8 +73,6 @@ On Isaac's laptop the Outgoing port is **COM12**. Yours will probably be a diffe
 
 **Tab looks empty?** Click **Add...**, choose **Outgoing**, click **Browse**, pick the HC-05, then click **OK** twice.
 
-![Fig. 8: The Bluetooth Settings window on the COM Ports tab with the HC-05's Outgoing line highlighted](imgs/fig8_com_ports_tab.png)
-
 ### Telling the ports apart in the Arduino IDE
 
 **Tools > Port** can show a bunch of ports. Here's how to read the list:
@@ -89,7 +85,7 @@ On Isaac's laptop the Outgoing port is **COM12**. Yours will probably be a diffe
 
 Device Manager (under **Ports (COM & LPT)**) lists both HC-05 ports as "Standard Serial over Bluetooth link", but it won't tell you which is Outgoing. The COM Ports tab is the place for that.
 
-![Fig. 9: The Arduino IDE Tools > Port menu with the Bluetooth Outgoing port checked](imgs/fig9_port_menu.png)
+
 
 ## Part 5: Open the Serial Monitor over Bluetooth
 
@@ -111,7 +107,7 @@ READY rc3  f b: tap to drive, hold to drive while held; l r turn; x stop; 1 2 3 
 
 A small technicality: the baud box doesn't actually matter on a Bluetooth port, because the HC-05 and the Mega already agree on 115200. Setting it to 115200 anyway means the same setting works over USB too.
 
-![Fig. 10: The Serial Monitor showing READY rc3 lines, the COM port in the message box, and 115200 baud](imgs/fig10_serial_monitor_ready.png)
+
 
 ### What the robot says, and what it means
 
@@ -212,9 +208,7 @@ STOP (turn done)
 
 Setting names vary a bit between app versions. What matters is that each arrow sends one letter, and keeps sending it while you hold it down.
 
-![Fig. 11: The app's controller settings with the arrows set to f, b, l, r and stop set to x](imgs/fig11_app_settings.png)
 
-![Fig. 12: The app connected to the HC-05, showing the Terminal with READY rc3 or the arrow keys screen with its connected indicator](imgs/fig12_app_connected.png)
 
 ### Driving
 
@@ -254,7 +248,6 @@ Avrdude done.  Thank you.
 
 Then the IDE shows **Done uploading**. Once the Serial Monitor reconnects (reopen it if it doesn't), the `READY` line will show your new version name. Nice work!
 
-![Fig. 13: The IDE Output panel after a Bluetooth upload, showing AVR device initialized, the Writing bar at 100%, and Done uploading](imgs/fig13_upload_output.png)
 
 ## Part 10: Uploading by USB later
 
