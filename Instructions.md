@@ -26,7 +26,7 @@ If you want to know what the project is or how it's wired, please refer to [READ
 
 6. Click the check mark (**Verify**). You should see a line starting with `Sketch uses` and one that says `Maximum is 253952 bytes`. If the maximum says 28672 instead, the wrong board is selected.
 
-![Fig. 6: The Arduino IDE with Tools > Board > Arduino AVR Boards open and Arduino Mega or Mega 2560 highlighted](imgs/fig6_board_menu.png)
+imgs/fig6_board_menu.png
 
 ## Part 2: Your first upload (USB cable)
 
